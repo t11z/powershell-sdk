@@ -30,7 +30,7 @@
             LicenseUri                 = 'https://github.com/t11z/powershell-sdk/blob/main/LICENSE'
             ProjectUri                 = 'https://github.com/t11z/powershell-sdk'
             ReleaseNotes               = 'https://github.com/t11z/powershell-sdk/blob/main/CHANGELOG.md'
-            Prerelease                 = 'preview1'
+            Prerelease                 = 'preview2'
             RequireLicenseAcceptance   = $false
             ExternalModuleDependencies = @()
         }
