@@ -8,7 +8,7 @@ branch. Prerelease versions (`0.x-previewN`) receive fixes only in the next prer
 ## Reporting a vulnerability
 
 Please do not open a public issue for security problems. Use GitHub's private vulnerability reporting for
-this repository: <https://github.com/nullthrone/powershell-sdk/security/advisories/new>. Include the module
+this repository: <https://github.com/t11z/powershell-sdk/security/advisories/new>. Include the module
 version, the PowerShell version and operating system, a description of the problem and, if possible, a
 minimal reproduction.
 

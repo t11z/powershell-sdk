@@ -116,5 +116,5 @@ REQUIREMENTS
     supported. The module has no runtime dependencies.
 
 SEE ALSO
-    https://github.com/nullthrone/powershell-sdk
+    https://github.com/t11z/powershell-sdk
     https://modelcontextprotocol.io/specification/2026-07-28
