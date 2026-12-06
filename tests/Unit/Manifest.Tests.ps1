@@ -58,7 +58,7 @@ Describe 'Module manifest' {
         $psData = $script:builtData.PrivateData.PSData
         @($psData.Tags) | Should -Contain 'MCP'
         @($psData.Tags) | Should -Contain 'PSEdition_Core'
-        $psData.ProjectUri | Should -Match '^https://github\.com/nullthrone/powershell-sdk'
+        $psData.ProjectUri | Should -Match '^https://github\.com/t11z/powershell-sdk'
         $psData.LicenseUri | Should -Match '^https://'
         $psData.RequireLicenseAcceptance | Should -BeFalse
     }

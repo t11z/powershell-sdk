@@ -1,6 +1,6 @@
 # Implementierungsplan: PowerShell SDK für Model Context Protocol (Server und Client)
 
-Repository: `nullthrone/powershell-sdk` (leer bis auf MIT-LICENSE). Branch: `claude/admiring-tesla-r738sg`.
+Repository: `t11z/powershell-sdk` (leer bis auf MIT-LICENSE). Branch: `claude/admiring-tesla-r738sg`.
 Normative Quelle: modelcontextprotocol.io, Revision **2026-07-28** (final; `latest` zeigt darauf). Die strukturierten Extraktionen der Spec-Seiten, von `schema.ts`, der Extensions, der Docs, der Conformance-Suite und der PowerShell-Plattformrecherche (38 Sektionen) sowie die Szenarienliste der Conformance-Suite liegen unter `docs/research/` (Sekundärmaterial, siehe dortige README). Die Schemas (`schema.ts`/`schema.json` für 2026-07-28, 2025-11-25, 2025-06-18) werden in M0 aus dem Spec-Repository nach `tests/Spec/` übernommen.
 
 ---

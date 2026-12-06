@@ -130,7 +130,7 @@ tool directly for unit tests of the tool itself. See `examples/echo-server.ps1`,
 ## Building from source
 
 ```powershell
-git clone https://github.com/nullthrone/powershell-sdk.git
+git clone https://github.com/t11z/powershell-sdk.git
 cd powershell-sdk
 ./build.ps1 -Bootstrap        # installs Pester, PSScriptAnalyzer, ModuleBuilder (+ Configuration, Metadata), InvokeBuild, PlatyPS
 ./build.ps1 -Task CI          # Analyze, Test, Package, PublishLocal

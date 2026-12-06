@@ -49,7 +49,7 @@ online or offline event.
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the community leaders
 responsible for enforcement through GitHub's private reporting on this repository
-(<https://github.com/nullthrone/powershell-sdk/security/advisories/new>, choose "code of conduct" as the
+(<https://github.com/t11z/powershell-sdk/security/advisories/new>, choose "code of conduct" as the
 subject) or by contacting the repository owner directly through GitHub. All complaints will be reviewed and
 investigated promptly and fairly.
 
